@@ -73,9 +73,11 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1420" height="829" alt="image" src="https://github.com/user-attachments/assets/791a8e6a-170a-4dcf-8310-d60194be4de4" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1480" height="1080" alt="image" src="https://github.com/user-attachments/assets/0b384c0d-9992-4594-9624-fbf19f11ace4" />
 
 
   **MODEL GRAPH:**
@@ -88,6 +90,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1363" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e387300-94c0-426f-ba82-350928329b8c" />
 
 
   **MODEL GRAPH:**
@@ -115,7 +118,16 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+  **Inverting amplifier**
+  <img width="701" height="411" alt="image" src="https://github.com/user-attachments/assets/79f8b540-247e-4fdb-bec9-f7712e8c2e15" />
+  <img width="1898" height="375" alt="image" src="https://github.com/user-attachments/assets/312af390-8e35-4e76-9acb-8d8a84752b76" />
+  **Non inverting amplifier**
+  <img width="430" height="388" alt="image" src="https://github.com/user-attachments/assets/78b7339c-9af9-4588-9fcc-5c57ba3c8e35" />
+  <img width="1900" height="359" alt="image" src="https://github.com/user-attachments/assets/d6799f3d-54d6-4408-b49e-9c11ac29c42b" />
+  **Differential amplifier**
+  <img width="571" height="255" alt="image" src="https://github.com/user-attachments/assets/09226ba0-fc2c-4ea7-8758-f7ff2b232c2a" />
+  <img width="1903" height="373" alt="image" src="https://github.com/user-attachments/assets/8e36ae79-ea90-42cc-88b3-a85bb1eae05e" />
+
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.

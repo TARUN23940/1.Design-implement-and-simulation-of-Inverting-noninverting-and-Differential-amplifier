@@ -81,12 +81,17 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1411" alt="image" src="https://github.com/user-attachments/assets/83adba85-256e-433c-84b0-bec77d403937" />
 
 
   **TABULATION:**
  
+<img width="1600" height="456" alt="image" src="https://github.com/user-attachments/assets/9d446699-5d4e-4ce7-a777-d9d76d6e2367" />
 
 **MODEL CALCULATION:**
+<img width="1599" height="575" alt="image" src="https://github.com/user-attachments/assets/092d5ed0-bb2c-4eac-82dd-0e57979ffb1a" />
+**GRAPH**
+<img width="1481" height="1600" alt="image" src="https://github.com/user-attachments/assets/79c20bab-4f4d-41ec-b938-afd67f228bc7" />
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
@@ -95,17 +100,30 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
   **MODEL GRAPH:**
 
+<img width="1399" height="865" alt="image" src="https://github.com/user-attachments/assets/1cd8d4bd-7216-4587-926a-797ff3313ef8" />
 
   **TABULATION:**
+<img width="1490" height="404" alt="image" src="https://github.com/user-attachments/assets/716baf85-9296-4522-8521-2709f1ae9c58" />
+**CALCULATION**
+<img width="1600" height="336" alt="image" src="https://github.com/user-attachments/assets/1b5277e7-179d-4f9f-9df0-c90479a46c38" />
+**GRAPH**
+<img width="1600" height="1554" alt="image" src="https://github.com/user-attachments/assets/248d2848-52bb-4cff-ac75-5fbb60dbdf9f" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1383" height="1022" alt="image" src="https://github.com/user-attachments/assets/4bafc115-de16-4a30-b1cf-37fbe74496cd" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1359" alt="image" src="https://github.com/user-attachments/assets/58dd6b82-4cb2-4c1b-9a4c-4f334e85c44e" />
 
 
   **TABULATION:**
+<img width="1414" height="637" alt="image" src="https://github.com/user-attachments/assets/cc539f2d-e7ff-45ef-b459-43e0e57874f8" />
+<img width="1450" height="583" alt="image" src="https://github.com/user-attachments/assets/5c19f63b-bd63-4b5f-a6d9-f10489f01b1b" />
+**GRAPH**
+<img width="1311" height="1600" alt="image" src="https://github.com/user-attachments/assets/a1fedb2d-ac40-4639-b023-57620c962227" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
